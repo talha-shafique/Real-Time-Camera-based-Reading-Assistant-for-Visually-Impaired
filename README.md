@@ -16,7 +16,9 @@ This was developed as a Final Year Project for a Bachelor of Engineering program
 
 The project is structured as a modular pipeline, where each major step of the process is handled by a dedicated module. The main `main.py` script orchestrates the flow of data through the pipeline.
 
-<img src="assets/pipeline.png" alt="Project Pipeline" width="600"/>
+<p align="center">                                                                                                           
+<img src="assets/pipeline.png" alt="Project Pipeline" width="500"/>                                                       
+</p> 
 
 The stages of the pipeline are as follows:
 
