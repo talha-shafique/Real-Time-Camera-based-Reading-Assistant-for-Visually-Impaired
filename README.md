@@ -1,4 +1,4 @@
-# Real-Time Camera-based Reading Assistant
+# [Real-Time Camera-based Reading Assistant](https://github.com/talha-shafique/Real-Time-Camera-based-Reading-Assistant-for-Visually-Impaired)
 
 This project is a real-time, camera-based reading assistant designed to help visually impaired individuals by converting printed text into audible speech. The system captures an image, processes it through a multi-stage computer vision pipeline to enhance quality and extract text, and then synthesizes the text into speech.
 
@@ -16,7 +16,7 @@ This was developed as a Final Year Project for a Bachelor of Engineering program
 
 The project is structured as a modular pipeline, where each major step of the process is handled by a dedicated module. The main `main.py` script orchestrates the flow of data through the pipeline.
 
-![Project Pipeline](assets/pipeline.png)
+<img src="assets/pipeline.png" alt="Project Pipeline" width="600"/>
 
 The stages of the pipeline are as follows:
 
@@ -48,8 +48,8 @@ The stages of the pipeline are as follows:
 
 1.  **Clone the repository:**
     ```bash
-    git clone <your-repository-url>
-    cd <your-repository-name>
+    git clone https://github.com/talha-shafique/Real-Time-Camera-based-Reading-Assistant-for-Visually-Impaired.git
+    cd Real-Time-Camera-based-Reading-Assistant-for-Visually-Impaired
     ```
 
 2.  **System Dependencies:**
@@ -75,6 +75,21 @@ The stages of the pipeline are as follows:
     ```
 3.  The script will print the corrected text to the console, save it to `final_text.txt`, and generate the spoken audio. An intermediate `preprocessed_output.jpg` will also be saved for inspection.
 
+## Project Structure
+
+```
+.
+├── main.py                 # Main script to run the pipeline
+├── preprocessing.py        # Image pre-processing functions
+├── ocr.py                  # OCR function
+├── text_processing.py      # Text cleaning and correction functions
+├── tts.py                  # Text-to-speech function
+├── requirements.txt        # Project dependencies
+├── README.md               # This file
+└── assets/
+    └── pipeline.png        # Diagram of the project pipeline
+```
+
 ## Future Work
 
 - Enhance OCR accuracy with more advanced deep learning models.
@@ -82,6 +97,3 @@ The stages of the pipeline are as follows:
 - Integrate a GUI for a more user-friendly experience.
 - Expand voice customization options in the TTS module.
 
-## License
-
-This project is licensed under the MIT License. See the `LICENSE` file for details.
